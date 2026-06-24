@@ -1,0 +1,10 @@
+body{
+     background-color:pink;
+     font family:arial,sans-serif;
+}
+
+.menu-section{
+       background-color:red;
+       padding:50px;
+       width:50%;
+}

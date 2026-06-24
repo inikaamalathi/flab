@@ -1,0 +1,8 @@
+<html>
+<head>
+<title>ERODE DISTRICT
+</title>
+</head>
+<body>
+<div style ="background-color:pink;padding:20px;">
+<img src ="img.png"
